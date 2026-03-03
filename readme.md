@@ -1,4 +1,4 @@
-# 🧠 SMART AI – Intent Based Chatbot (PyTorch + Tkinter)
+# 🧠 AI – Intent Based Chatbot (PyTorch + Tkinter)
 
 A simple desktop chatbot built using **Natural Language Processing (NLP)** and **PyTorch**.  
 This chatbot understands user input, predicts the intent using a neural network, and responds accordingly through a clean Tkinter GUI.
