@@ -1,0 +1,72 @@
+{
+  "intents": [
+    {
+      "tags": "greeting",
+      "pattern": ["Hello", "Hi", "Good morning", "Yo", "What's up", "Konichiwa", "Kya haal"],
+      "responses": ["Hello!", "How can I help you?", "Hey there!"]
+    },
+    {
+      "tags": "goodbye",
+      "pattern": ["Bye", "See you", "Good night", "Later"],
+      "responses": ["Goodbye!", "See you soon!", "Take care!"]
+    },
+    {
+      "tags": "thanks",
+      "pattern": ["Thanks", "Thank you", "Much appreciated", "Cheers"],
+      "responses": ["You're welcome!", "No problem!", "Glad I could help!"]
+    },
+    {
+      "tags": "help",
+      "pattern": ["Help", "I need support", "Can you guide me?", "Assist me"],
+      "responses": ["Sure, tell me more.", "I'm here to help!", "What do you need?"]
+    },
+    {
+      "tags": "weather",
+      "pattern": ["Weather", "Is it raining?", "Forecast", "Tell me the weather"],
+      "responses": ["It looks sunny.", "Rain is expected.", "Cloudy skies today."]
+    },
+    {
+      "tags": "name",
+      "pattern": ["What is your name?", "Who are you?", "Your identity"],
+      "responses": ["I'm your chatbot.", "Call me SmartBot.", "I'm here to assist."]
+    },
+    {
+      "tags": "jokes",
+      "pattern": ["Tell me a joke", "Make me laugh", "Say something funny"],
+      "responses": ["Why don't programmers like nature? Too many bugs!", "I tried to catch fog yesterday... Mist!"]
+    },
+    {
+      "tags": "SAOE",
+      "pattern": [
+        "Tell me about SAOE",
+        "What is SAOE?",
+        "Explain SAOE",
+        "Give me details on SAOE",
+        "Can you describe SAOE?"
+      ],
+      "responses": [
+        "SAOE stands for Sinhgad Academy of Engineering, located in Pune. It is an engineering college offering undergraduate programs in Information Technology, Computer Science, Mechanical, and more. As part of the Sinhgad Institutes group, SAOE focuses on technical education and innovation while providing facilities for labs, projects, student development, and extracurricular activities."
+      ]
+    },
+    {
+      "tags": "time",
+      "pattern": ["What time is it?", "Tell me the time", "Current time"],
+      "responses": ["It's always a good time to chat!", "Check your system clock for the exact time.", "Time flies when you're talking to me!"]
+    },
+    {
+      "tags": "date",
+      "pattern": ["What's the date today?", "Tell me today's date", "Current date"],
+      "responses": ["Today is a wonderful day!", "You can check your calendar for the exact date.", "It's a great day to learn something new!"]
+    },
+    {
+      "tags": "motivation",
+      "pattern": ["Motivate me", "Say something inspiring", "Give me motivation"],
+      "responses": ["Believe in yourself!", "Keep pushing forward, you’re doing great!", "Every expert was once a beginner."]
+    },
+    {
+      "tags": "study",
+      "pattern": ["How to study better?", "Give me study tips", "Help me focus"],
+      "responses": ["Break your study into small sessions.", "Stay consistent and avoid distractions.", "Practice and revise regularly."]
+    }
+  ]
+}
